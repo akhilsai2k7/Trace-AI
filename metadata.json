@@ -1,0 +1,6 @@
+{
+  "name": "TRACE AI",
+  "description": "The Intelligent Lost & Found Investigation System powered by multi-agent AI collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
